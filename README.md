@@ -38,6 +38,7 @@ Technologies and frameworks will be documented as they are introduced in the rep
 ## 📈 Learning Approach
 
 - Concept-based learning
+- Hands-on programming
 - Continuous experimentation
 - Regular code updates
 
