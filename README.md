@@ -44,10 +44,3 @@ Technologies and frameworks will be documented as they are introduced in the rep
 ## 👨‍💻 Author
 
 **Atharv Bhosale**
-
-Computer Engineering Graduate | Aspiring Software Engineer | AI/ML Developer
-
-
----
-
-⭐ If you find this repository useful, consider giving it a star!
